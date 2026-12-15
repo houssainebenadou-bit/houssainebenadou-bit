@@ -11,7 +11,7 @@ Python · SQL · HTML · CSS · JavaScript · C · Excel
 
 - **[Atlas People Payroll](https://github.com/houssainebenadou-bit/Atlas-People-Payroll)** — gestion RH et paie marocaine (CNSS, AMO, IR), HTML/CSS/JavaScript + Flask + PostgreSQL. [Démo en ligne](https://atlas-people-payroll-demo.vercel.app)
 - **[Loan Amortization Calculator](https://github.com/houssainebenadou-bit/Loan-Amortization-Calculator)** — simulateur de crédit et tableau d'amortissement, versions Python/Streamlit et HTML/CSS/JavaScript. [Version web](https://houssainebenadou-bit.github.io/Loan-Amortization-Calculator/)
-- **[AI Job Matcher](https://github.com/houssainebenadou-bit/AI-Job-Matcher)** — classement d'offres d'emploi par compatibilité et analyse des compétences manquantes, Python et Streamlit.
+- **[AI Job Matcher](https://github.com/houssainebenadou-bit/AI-Job-Matcher)** — classement d'offres d'emploi par compatibilité et analyse des compétences manquantes, Python et Streamlit. [Démo en ligne](https://ai-job-matcher-ma.streamlit.app)
 
 ## Actuellement
 
