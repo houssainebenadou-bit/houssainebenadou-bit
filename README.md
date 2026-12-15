@@ -1,16 +1,21 @@
-## Hi there 👋
+# Bonjour, je suis El Houssaine Benadou
 
-<!--
-**houssainebenadou-bit/houssainebenadou-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en 3e année de Licence d'Excellence en Informatique Appliquée à la Gestion (Université Moulay Ismail, Errachidia).
+Je m'oriente vers le data engineering et la fintech.
 
-Here are some ideas to get you started:
+## Compétences
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Python · SQL · HTML · CSS · JavaScript · C · Excel
+
+## Projets
+
+- **[Atlas People Payroll](https://github.com/houssainebenadou-bit/Atlas-People-Payroll)** — gestion RH et paie marocaine (CNSS, AMO, IR), HTML/CSS/JavaScript + Flask + PostgreSQL. [Démo en ligne](https://atlas-people-payroll-demo.vercel.app)
+- **[Loan Amortization Calculator](https://github.com/houssainebenadou-bit/Loan-Amortization-Calculator)** — simulateur de crédit et tableau d'amortissement, versions Python/Streamlit et HTML/CSS/JavaScript. [Version web](https://houssainebenadou-bit.github.io/Loan-Amortization-Calculator/)
+
+## Actuellement
+
+À la recherche d'un stage de fin d'études (PFE).
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/houssaine-benadou-388b46395)
