@@ -14,7 +14,7 @@ Technologies utilisées dans mes projets : Next.js · NestJS · TypeScript · Fa
 - **[NEXORA](https://github.com/houssainebenadou-bit/nexora)** — plateforme de gestion d'entreprise multi-organisation : inventaire multi-entrepôts, ventes, facturation marocaine (TVA), achats, RH et paie, copilot IA. Next.js + NestJS + PostgreSQL. [Démo en ligne](https://nexora-demo-omega.vercel.app)
 - **[Atlas People Payroll](https://github.com/houssainebenadou-bit/Atlas-People-Payroll)** — gestion RH et paie marocaine (CNSS, AMO, IR), HTML/CSS/JavaScript + Flask + PostgreSQL. [Démo en ligne](https://atlas-people-payroll-demo.vercel.app)
 - **[AI Job Matcher](https://github.com/houssainebenadou-bit/AI-Job-Matcher)** — classement d'offres d'emploi par compatibilité et analyse des compétences manquantes, Python (Flask) + HTML/CSS/JavaScript. [Démo en ligne](https://ai-job-matcher-ma.vercel.app)
-- **[Loan Amortization Calculator](https://github.com/houssainebenadou-bit/Loan-Amortization-Calculator)** — simulateur de crédit et tableau d'amortissement, versions Python/Streamlit et HTML/CSS/JavaScript. [Version web](https://houssainebenadou-bit.github.io/Loan-Amortization-Calculator/)
+- **[Loan Amortization Calculator](https://github.com/houssainebenadou-bit/Loan-Amortization-Calculator)** — simulateur de crédit avec remboursement anticipé, comparaison d'offres et tableau d'amortissement, HTML/CSS/JavaScript + Python. [Démo en ligne](https://houssainebenadou-bit.github.io/Loan-Amortization-Calculator/)
 
 ## Actuellement
 
