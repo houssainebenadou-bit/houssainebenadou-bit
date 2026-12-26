@@ -11,10 +11,12 @@ Technologies utilisées dans mes projets : Next.js · NestJS · TypeScript · Fa
 
 ## Projets
 
-- **[NEXORA](https://github.com/houssainebenadou-bit/nexora)** — plateforme de gestion d'entreprise multi-organisation : inventaire multi-entrepôts, ventes, facturation marocaine (TVA), achats, RH et paie, copilot IA. Next.js + NestJS + PostgreSQL. [Démo en ligne](https://nexora-demo-omega.vercel.app)
-- **[Atlas People Payroll](https://github.com/houssainebenadou-bit/Atlas-People-Payroll)** — gestion RH et paie marocaine (CNSS, AMO, IR), HTML/CSS/JavaScript + Flask + PostgreSQL. [Démo en ligne](https://atlas-people-payroll-demo.vercel.app)
-- **[AI Job Matcher](https://github.com/houssainebenadou-bit/AI-Job-Matcher)** — classement d'offres d'emploi par compatibilité et analyse des compétences manquantes, Python (Flask) + HTML/CSS/JavaScript. [Démo en ligne](https://ai-job-matcher-ma.vercel.app)
-- **[Loan Amortization Calculator](https://github.com/houssainebenadou-bit/Loan-Amortization-Calculator)** — simulateur de crédit avec remboursement anticipé, comparaison d'offres et tableau d'amortissement, HTML/CSS/JavaScript + Python. [Démo en ligne](https://houssainebenadou-bit.github.io/Loan-Amortization-Calculator/)
+- **Nour Éducation** — plateforme multi-centre pour centres d'enseignement : test de niveau adaptatif, réservation vocale, demandes d'inscription, espace élève, présence et paiements. Next.js + PostgreSQL. [Application en ligne](https://nour-education-delta.vercel.app) · [Code](https://github.com/houssainebenadou-bit/nour-education)
+- **Observatoire des données du Maroc** — statistiques publiques réelles des 12 régions (HCP, Banque mondiale) : carte interactive, tableau de bord, comparaison, chaque chiffre sourcé. React + TypeScript. [Code](https://github.com/houssainebenadou-bit/observatoire-donnees-maroc)
+- **[NEXORA](https://github.com/houssainebenadou-bit/nexora)** — plateforme de gestion d'entreprise multi-organisation : inventaire multi-entrepôts, ventes, facturation marocaine (TVA), achats, RH et paie, copilot IA. Next.js + NestJS + PostgreSQL. [Application en ligne](https://nexora-demo-omega.vercel.app)
+- **[Atlas People Payroll](https://github.com/houssainebenadou-bit/Atlas-People-Payroll)** — gestion RH et paie marocaine (CNSS, AMO, IR), HTML/CSS/JavaScript + Flask + PostgreSQL. [Application en ligne](https://atlas-people-payroll-demo.vercel.app)
+- **[AI Job Matcher](https://github.com/houssainebenadou-bit/AI-Job-Matcher)** — classement d'offres d'emploi par compatibilité et analyse des compétences manquantes, Python (Flask) + HTML/CSS/JavaScript. [Application en ligne](https://ai-job-matcher-ma.vercel.app)
+- **[Loan Amortization Calculator](https://github.com/houssainebenadou-bit/Loan-Amortization-Calculator)** — simulateur de crédit avec remboursement anticipé, comparaison d'offres et tableau d'amortissement, HTML/CSS/JavaScript + Python. [Application en ligne](https://houssainebenadou-bit.github.io/Loan-Amortization-Calculator/)
 
 ## Actuellement
 
