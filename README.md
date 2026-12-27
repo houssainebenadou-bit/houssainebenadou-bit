@@ -24,4 +24,10 @@ Technologies utilisées dans mes projets : Next.js · NestJS · TypeScript · Fa
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/houssaine-benadou-388b46395)
+- Courriel : [houssainebenadou@gmail.com](mailto:houssainebenadou@gmail.com)
+- GitHub : [github.com/houssainebenadou-bit](https://github.com/houssainebenadou-bit)
+- [LinkedIn](https://www.linkedin.com/in/houssaine-benadou-388b46395)
+
+---
+
+<p align="center"><sub>© 2026 El Houssaine Benadou · <a href="mailto:houssainebenadou@gmail.com">houssainebenadou@gmail.com</a> · <a href="https://github.com/houssainebenadou-bit">github.com/houssainebenadou-bit</a></sub></p>
