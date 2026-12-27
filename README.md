@@ -13,6 +13,7 @@ Technologies utilisées dans mes projets : Next.js · NestJS · TypeScript · Fa
 
 ## Projets à la une
 
+- **AMANE** — assurance paramétrique agricole au Maroc : risque de sécheresse sur 35 saisons et 24 zones (données publiques sourcées), simulateur de contrat indiciel, portefeuille et réassurance. React + TypeScript. [Application en ligne](https://amane-sable.vercel.app) · [Code](https://github.com/houssainebenadou-bit/amane)
 - **Observatoire des données du Maroc** — statistiques publiques réelles des 12 régions (HCP, Banque mondiale) : carte interactive, tableau de bord, comparaison, chaque chiffre sourcé. React + TypeScript. [Application en ligne](https://observatoire-donnees-maroc.vercel.app) · [Code](https://github.com/houssainebenadou-bit/observatoire-donnees-maroc)
 - **[Loan Amortization Calculator](https://github.com/houssainebenadou-bit/Loan-Amortization-Calculator)** — simulateur de crédit avec remboursement anticipé, comparaison d'offres et tableau d'amortissement, HTML/CSS/JavaScript + Python. C'est mon projet complet et déployé. [Application en ligne](https://houssainebenadou-bit.github.io/Loan-Amortization-Calculator/)
 - **[NEXORA](https://github.com/houssainebenadou-bit/nexora)** — plateforme de gestion d'entreprise multi-organisation : inventaire multi-entrepôts, ventes, facturation marocaine (TVA), achats, RH et paie, copilot IA. Next.js + NestJS + PostgreSQL. [Application en ligne](https://nexora-demo-omega.vercel.app)
